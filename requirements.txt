@@ -1,0 +1,17 @@
+requests
+aiogram
+python_dotenv
+asyncio
+tika
+python-docx
+openai
+pdf2image
+chromadb==0.5.3
+langchain==0.2.14
+tiktoken
+langchain-community
+halo
+langchain-openai
+langchain-huggingface
+flask
+flask-socketio
